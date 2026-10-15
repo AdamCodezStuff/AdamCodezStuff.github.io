@@ -332,16 +332,16 @@ var Gamification = (function () {
 
     // Check for WASD key presses
     if (keys["w"]) {
-      player1.y -= 3;
+      player1.y -= 0.25;
     }
     if (keys["s"]) {
-      player1.y += 3;
+      player1.y += 0.25;
     }
     if (keys["a"]) {
-      player1.x -= 3;
+      player1.x -= 0.25;
     }
     if (keys["d"]) {
-      player1.x += 3;
+      player1.x += 0.25;
     }
 
     // Keep player in bounds (wrap around screen)
@@ -354,16 +354,16 @@ var Gamification = (function () {
 
     // Check for Arrow key presses
     if (keys["arrowup"]) {
-      player2.y -= 3;
+      player2.y -= 0.25;
     }
     if (keys["arrowdown"]) {
-      player2.y += 3;
+      player2.y += 0.25;
     }
     if (keys["arrowleft"]) {
-      player2.x -= 3;
+      player2.x -= 0.25;
     }
     if (keys["arrowright"]) {
-      player2.x += 3;
+      player2.x += 0.25;
     }
 
     // Keep player in bounds (wrap around screen)
@@ -531,16 +531,16 @@ function updatePlayer1() {
 
   // Check for WASD key presses
   if (keys["w"]) {
-    player1.y -= 3;
+    player1.y -= 0.25;
   }
   if (keys["s"]) {
-    player1.y += 3;
+    player1.y += 0.25;
   }
   if (keys["a"]) {
-    player1.x -= 3;
+    player1.x -= 0.25;
   }
   if (keys["d"]) {
-    player1.x += 3;
+    player1.x += 0.25;
   }
 
   // Keep player in bounds (wrap around screen)
@@ -553,16 +553,16 @@ function updatePlayer2() {
 
   // Check for arrow key presses (using lowercase as set by keyboard handler)
   if (keys["arrowup"]) {
-    player2.y -= 3;
+    player2.y -= 0.25;
   }
   if (keys["arrowdown"]) {
-    player2.y += 3;
+    player2.y += 0.25;
   }
   if (keys["arrowleft"]) {
-    player2.x -= 3;
+    player2.x -= 0.25;
   }
   if (keys["arrowright"]) {
-    player2.x += 3;
+    player2.x += 0.25;
   }
 
   // Keep player in bounds (wrap around screen)

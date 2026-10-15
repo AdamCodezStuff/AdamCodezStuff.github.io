@@ -32,6 +32,15 @@ circles.push(circle);
 
         };
 
+Gamification.init({
+    canvas: canvas,
+    view: view,
+    draw: draw,
+    physikz: physikz,
+    circles: circles,
+    game: game
+});
+
 
         // TODO 3 : Call the drawCircle() function
 for (var i = 0; i < 100; i++) {
@@ -58,6 +67,9 @@ for (var i = 0; i < 100; i++) {
 
 for (var i = 0; i < circles.length; i++) {
   physikz.updatePosition(circles[0+i]);
+  // Update gamification features each frame
+Gamification.update();
+
 }
 
             
