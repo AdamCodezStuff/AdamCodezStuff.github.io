@@ -210,3 +210,11 @@ color: black;
 #portfolio a:hover::after {
   opacity: 1;
 }
+#secret{
+  color: #ffffff;
+  text-decoration: none;
+  transition:all 0.25s
+}
+#secret:hover{
+  color: #ff00ff;
+}
