@@ -14,10 +14,10 @@ buttonCheck.addEventListener("click", () => {
     return;
   }
 
-  if (sides.trim() === "") {
+  if (!Number.isFinite(+sides)) {
     alert("INVALID ROLL");
     return;
-  }
+  }else{
 
   sides = +sides;
   var result = diceroll(sides);
@@ -45,4 +45,5 @@ buttonCheck.addEventListener("click", () => {
    
   document.getElementById("response").textContent = sideRolled;
   document.getElementById("side").textContent = sides;
+}
 });
